@@ -1,7 +1,5 @@
 # libprocessing Roadmap
 
-#Processing
-
 The libprocessing roadmap is split into a few high-level categories, plus a foundation that everything else depends on:
 
 0. **Foundations**: stability, docs, and distribution that make everything else trustworthy.
